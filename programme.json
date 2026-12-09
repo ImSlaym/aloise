@@ -1,0 +1,406 @@
+{
+ "format": "programme-pointu",
+ "version": 1,
+ "seedVersion": 1,
+ "name": "Cardio express",
+ "rules": "3 séances de 15-20 min par semaine. Les jours sont indicatifs : une séance ratée se fait le lendemain, sans culpabiliser.\nIntensité « à fond » = environ 8/10 : essoufflée, tu ne peux dire que quelques mots. La récup, c'est de la marche sur place.\nDes séances courtes et intenses améliorent l'endurance du cœur : même ≤15 min par séance (méta-analyse 2023), même à la maison sans matériel (essais 2021).\nRepère OMS : 75 min d'effort intense par semaine, ou 150 min modéré, + du renfo 2 jours par semaine. La marche de tous les jours compte aussi.\nProgression : semaines 1-2 en 30 s / 30 s ; semaines 3-4 en 40 s / 20 s ; ensuite ajoute 1 tour.\nSans sauts (voisins, fatigue) : jumping jacks → step jacks (un pied après l'autre), patineur → pas latéral, burpees déjà sans saut.\nDouleur articulaire, malaise ou vertige : on arrête la séance.",
+ "days": [
+  {
+   "t": "Cardio",
+   "dur": "15 min",
+   "note": "10 min d'intervalles : chaque exercice 2 × 30 s à fond (8/10, tu ne peux dire que quelques mots), 30 s de marche sur place entre chaque.",
+   "ex": [
+    {
+     "id": "a1",
+     "sec": "Échauffement (3 min)",
+     "n": "Marche sur place, genoux de plus en plus hauts",
+     "s": 1,
+     "r": "1 min",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=Ac8M_Osjy6s"
+    },
+    {
+     "id": "a2",
+     "sec": "Échauffement (3 min)",
+     "n": "Cercles de bras",
+     "s": 1,
+     "r": "10/sens",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=UVMEnIaY8aU"
+    },
+    {
+     "id": "a3",
+     "sec": "Échauffement (3 min)",
+     "n": "Squats au poids du corps",
+     "s": 1,
+     "r": "10",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=P-yaD24bUE8"
+    },
+    {
+     "id": "a4",
+     "sec": "Échauffement (3 min)",
+     "n": "Fentes arrière alternées",
+     "s": 1,
+     "r": "8",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=xrPteyQLGAo"
+    },
+    {
+     "id": "a5",
+     "sec": "Intervalles (10 min)",
+     "n": "Jumping jacks",
+     "s": 2,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=iSSAk4XCsRA"
+    },
+    {
+     "id": "a6",
+     "sec": "Intervalles (10 min)",
+     "n": "Squats rapides",
+     "s": 2,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=P-yaD24bUE8"
+    },
+    {
+     "id": "a7",
+     "sec": "Intervalles (10 min)",
+     "n": "Montées de genoux",
+     "s": 2,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=ZNDHivUg7vA"
+    },
+    {
+     "id": "a8",
+     "sec": "Intervalles (10 min)",
+     "n": "Mountain climbers",
+     "s": 2,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=x-W86CmGpxA"
+    },
+    {
+     "id": "a9",
+     "sec": "Intervalles (10 min)",
+     "n": "Patineur (sauts latéraux)",
+     "s": 2,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=Xz27DudBfSs"
+    },
+    {
+     "id": "a10",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des quadriceps debout",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=zi5__zBRzYc"
+    },
+    {
+     "id": "a11",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des ischio-jambiers assise",
+     "s": 1,
+     "r": "30 s",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=u55F2jOzBVI"
+    },
+    {
+     "id": "a12",
+     "sec": "Retour au calme (2 min)",
+     "n": "Pigeon (fessiers)",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=1o7awuDGzag"
+    }
+   ]
+  },
+  {
+   "t": "Repos",
+   "dur": "",
+   "note": "",
+   "ex": []
+  },
+  {
+   "t": "Cardio + renfo",
+   "dur": "18 min",
+   "note": "Circuit à l'élastique : enchaîne les 5 exercices, puis recommence (3 tours). Repos court, le cœur reste haut.",
+   "ex": [
+    {
+     "id": "a101",
+     "sec": "Échauffement (3 min)",
+     "n": "Marche sur place, genoux de plus en plus hauts",
+     "s": 1,
+     "r": "1 min",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=Ac8M_Osjy6s"
+    },
+    {
+     "id": "a102",
+     "sec": "Échauffement (3 min)",
+     "n": "Cercles de bras",
+     "s": 1,
+     "r": "10/sens",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=UVMEnIaY8aU"
+    },
+    {
+     "id": "a103",
+     "sec": "Échauffement (3 min)",
+     "n": "Squats au poids du corps",
+     "s": 1,
+     "r": "10",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=P-yaD24bUE8"
+    },
+    {
+     "id": "a104",
+     "sec": "Échauffement (3 min)",
+     "n": "Fentes arrière alternées",
+     "s": 1,
+     "r": "8",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=xrPteyQLGAo"
+    },
+    {
+     "id": "a105",
+     "sec": "Circuit × 3 tours",
+     "n": "Squat à l'élastique",
+     "s": 3,
+     "r": "12",
+     "rest": 15,
+     "v": "https://www.youtube.com/watch?v=D-SD9mGJ3Ok"
+    },
+    {
+     "id": "a106",
+     "sec": "Circuit × 3 tours",
+     "n": "Rowing à l'élastique",
+     "s": 3,
+     "r": "12",
+     "rest": 15,
+     "v": "https://www.youtube.com/watch?v=LSkyinhmA8k"
+    },
+    {
+     "id": "a107",
+     "sec": "Circuit × 3 tours",
+     "n": "Pont fessier, élastique au-dessus des genoux",
+     "s": 3,
+     "r": "15",
+     "rest": 15,
+     "v": "https://www.youtube.com/watch?v=p7cFEtMC68g"
+    },
+    {
+     "id": "a108",
+     "sec": "Circuit × 3 tours",
+     "n": "Développé épaules à l'élastique",
+     "s": 3,
+     "r": "10",
+     "rest": 15,
+     "v": "https://www.youtube.com/watch?v=Zli1UXH9ZeE"
+    },
+    {
+     "id": "a109",
+     "sec": "Circuit × 3 tours",
+     "n": "Jumping jacks (fin de tour)",
+     "s": 3,
+     "r": "40 s",
+     "rest": 45,
+     "v": "https://www.youtube.com/watch?v=iSSAk4XCsRA"
+    },
+    {
+     "id": "a110",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des quadriceps debout",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=zi5__zBRzYc"
+    },
+    {
+     "id": "a111",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des ischio-jambiers assise",
+     "s": 1,
+     "r": "30 s",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=u55F2jOzBVI"
+    },
+    {
+     "id": "a112",
+     "sec": "Retour au calme (2 min)",
+     "n": "Pigeon (fessiers)",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=1o7awuDGzag"
+    }
+   ]
+  },
+  {
+   "t": "Repos",
+   "dur": "",
+   "note": "",
+   "ex": []
+  },
+  {
+   "t": "Repos",
+   "dur": "",
+   "note": "",
+   "ex": []
+  },
+  {
+   "t": "Cardio + gainage",
+   "dur": "17 min",
+   "note": "Intervalles courts puis gainage et un peu d'élastique : la 2e séance de renfo de la semaine.",
+   "ex": [
+    {
+     "id": "a201",
+     "sec": "Échauffement (3 min)",
+     "n": "Marche sur place, genoux de plus en plus hauts",
+     "s": 1,
+     "r": "1 min",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=Ac8M_Osjy6s"
+    },
+    {
+     "id": "a202",
+     "sec": "Échauffement (3 min)",
+     "n": "Cercles de bras",
+     "s": 1,
+     "r": "10/sens",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=UVMEnIaY8aU"
+    },
+    {
+     "id": "a203",
+     "sec": "Échauffement (3 min)",
+     "n": "Squats au poids du corps",
+     "s": 1,
+     "r": "10",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=P-yaD24bUE8"
+    },
+    {
+     "id": "a204",
+     "sec": "Échauffement (3 min)",
+     "n": "Fentes arrière alternées",
+     "s": 1,
+     "r": "8",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=xrPteyQLGAo"
+    },
+    {
+     "id": "a205",
+     "sec": "Intervalles (8 min)",
+     "n": "Burpees sans saut",
+     "s": 4,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=I4dqZX8gJ6M"
+    },
+    {
+     "id": "a206",
+     "sec": "Intervalles (8 min)",
+     "n": "Montées de genoux",
+     "s": 4,
+     "r": "30 s",
+     "rest": 30,
+     "v": "https://www.youtube.com/watch?v=ZNDHivUg7vA"
+    },
+    {
+     "id": "a207",
+     "sec": "Renfo (5 min)",
+     "n": "Squat à l'élastique",
+     "s": 2,
+     "r": "12",
+     "rest": 20,
+     "v": "https://www.youtube.com/watch?v=D-SD9mGJ3Ok"
+    },
+    {
+     "id": "a208",
+     "sec": "Renfo (5 min)",
+     "n": "Rowing à l'élastique",
+     "s": 2,
+     "r": "12",
+     "rest": 20,
+     "v": "https://www.youtube.com/watch?v=LSkyinhmA8k"
+    },
+    {
+     "id": "a209",
+     "sec": "Gainage (3 min)",
+     "n": "Planche",
+     "s": 2,
+     "r": "30 s",
+     "rest": 20,
+     "v": "https://www.youtube.com/watch?v=6LqqeBtFn9M"
+    },
+    {
+     "id": "a210",
+     "sec": "Gainage (3 min)",
+     "n": "Dead bug",
+     "s": 2,
+     "r": "8/côté",
+     "rest": 20,
+     "v": "https://www.youtube.com/watch?v=GbSC02oU3To"
+    },
+    {
+     "id": "a211",
+     "sec": "Gainage (3 min)",
+     "n": "Gainage latéral",
+     "s": 2,
+     "r": "20 s/côté",
+     "rest": 20,
+     "v": "https://www.youtube.com/watch?v=NXr4Fw8q60o"
+    },
+    {
+     "id": "a212",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des quadriceps debout",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=zi5__zBRzYc"
+    },
+    {
+     "id": "a213",
+     "sec": "Retour au calme (2 min)",
+     "n": "Étirement des ischio-jambiers assise",
+     "s": 1,
+     "r": "30 s",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=u55F2jOzBVI"
+    },
+    {
+     "id": "a214",
+     "sec": "Retour au calme (2 min)",
+     "n": "Pigeon (fessiers)",
+     "s": 1,
+     "r": "30 s/côté",
+     "rest": 0,
+     "v": "https://www.youtube.com/watch?v=1o7awuDGzag"
+    }
+   ]
+  },
+  {
+   "t": "Marche",
+   "dur": "20 – 30 min, facultatif",
+   "note": "Bonus : une marche d'un bon pas compte aussi pour la santé du cœur.",
+   "ex": [
+    {
+     "id": "a301",
+     "sec": "Bonus",
+     "n": "Marche d'un bon pas",
+     "s": 1,
+     "r": "20 – 30 min",
+     "rest": 0,
+     "v": ""
+    }
+   ]
+  }
+ ]
+}
